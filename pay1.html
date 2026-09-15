@@ -145,6 +145,7 @@ async function pay(type) {
 
     handler: function (response) {
       alert("Payment Successful\nPayment ID: " + response.razorpay_payment_id);
+      window.location.href = "index.html";
     }
   };
 
